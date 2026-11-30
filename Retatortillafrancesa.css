@@ -1,0 +1,26 @@
+h1{
+    background-color: blue;
+    color: white;
+}
+
+h2{
+    background-color: red;
+    color: white;
+    text-shadow: 2px 2px 5px red;
+    color: rgb(255, 255, 255, 0.6);
+}
+
+p{
+    font-family: Helvetica, Verdana, “Times New Roman”, serif;
+    font-size: 16px;
+    text-align: center;
+}
+
+ul{
+    font-style: italic;
+    text-shadow: 2px 2px 5px red;
+}
+
+ol{
+    text-shadow: 2px 2px 5px blue;
+}
