@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tamaño de elementos</title>
+
+</head>
+
+<body>
+
+    <div class="contenedor">
+        <div class="bloque">Bloque (ancho 100% hasta max-width)</div>
+        <span class="linea">En linea (ignora width/height)</span>
+        <a href="#" class="linea-bloque">Inline-block (si acepta tamano)</a>
+    </div>
+
+    <style>
+        .contenedor {
+            height: 200px;
+            background: #eee;
+        }
+
+        .bloque {
+            background: salmon;
+            max-width: 400px;
+            /* Frena el ancho automático de bloque */
+            /* Funciona porque el padre tiene 200px */
+
+            height: 30%;
+        }
+
+        .linea {
+            background: gold;
+            width: 300px;
+
+            /* El navegador lo ignora */
+        }
+
+        .linea-bloque {
+            display: inline-block;
+            background: lightgreen;
+            /* Sí se aplica */
+            min-height: 40px;
+            /* Altura minima asegurada */
+        }
+    </style>
+</body>
+
+</html>
