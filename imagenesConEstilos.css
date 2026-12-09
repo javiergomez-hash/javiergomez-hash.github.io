@@ -1,0 +1,29 @@
+#cuadrado1 {
+    width: 200px;
+    height: 200px;
+    background-image: url('Sevilla_FC_logo.svg.webp');
+    background-size: 50px 50px;
+    border: 2px solid red;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#cuadrado2 {
+    width: 200px;
+    height: 200px;
+    background-image: url('Sevilla_FC_logo.svg.webp');
+    background-size: 50px 50px;
+    border: 2px solid blue;
+    background-repeat: repeat-x;
+    background-position: bottom;
+}
+
+#cuadrado3 {
+    width: 200px;
+    height: 200px;
+    background-image: url('Sevilla_FC_logo.svg.webp');
+    background-size: 50px 50px;
+    border: 2px solid green;
+    background-repeat: repeat-y;
+    background-position: right;
+}
