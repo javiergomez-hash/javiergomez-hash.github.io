@@ -1,0 +1,31 @@
+
+.tabla {
+    width: 50%;
+    margin: 0 auto;
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.celda {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+
+.tabla-div {
+    display: table;
+    width: 50%;
+    margin: 0 auto;
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.fila {
+    display: table-row;
+}
+
+.celda-div {
+    display: table-cell;
+    border: 1px solid black;
+    padding: 10px;
+}
