@@ -1,13 +1,13 @@
-
 .tabla {
     width: 50%;
-    margin: 0 auto;
-    border: 1px solid black;
-    border-collapse: collapse;
+    margin: auto 20px;
+    border: 1px solid gray;
+    border-collapse: separate;
+    border-spacing: 2px;
 }
 
 .celda {
-    border: 1px solid black;
+    border: 1px solid gray;
     padding: 10px;
 }
 
@@ -15,9 +15,9 @@
 .tabla-div {
     display: table;
     width: 50%;
-    margin: 0 auto;
-    border: 1px solid black;
-    border-collapse: collapse;
+    margin:  auto 20px;
+    border: 1px solid blue;
+    border-spacing: 2px;
 }
 
 .fila {
@@ -26,6 +26,22 @@
 
 .celda-div {
     display: table-cell;
-    border: 1px solid black;
+    border: 1px solid green;
+    padding: 10px;
+}
+
+.tabla-float {
+    width: 50%;
+    margin:  auto 20px;
+    border: 1px solid blue;
+    overflow: hidden;
+    
+}
+
+.celda-float {
+    float: left;
+    box-sizing: border-box;
+    width: 33.33%;
+    border: 1px solid green;
     padding: 10px;
 }
